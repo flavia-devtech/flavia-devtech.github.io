@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio Flavia Oliveira - Desenvolvedora de Sistemas">
+    <title>Flavia Oliveira | Desenvolvedora de Sistemas</title>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+
+        :root {
+            --bg: #050505;
+            --surface: #0F0F0F;
+            --card: #171717;
+            --text: #FFFFFF;
+            --gray: #BFBFBF;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        h1, h2 {
+            font-family: 'Bodoni Moda', serif;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: radial-gradient(circle at center, rgba(255,255,255,0.06) 0%, transparent 65%);
+        }
+
+        .profile-photo {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgba(255,255,255,0.18);
+            box-shadow: 0 0 100px rgba(255,255,255,0.22),
+                        inset 0 0 60px rgba(0,0,0,0.8);
+            margin-bottom: 3rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(3.8rem, 12vw, 7.8rem);
+            line-height: 0.9;
+            margin-bottom: 1rem;
+        }
+
+        .hero .title {
+            font-size: 1.5rem;
+            color: var(--gray);
+            letter-spacing: 0.3em;
+            margin-bottom: 4rem;
+        }
+
+        .btn-primary {
+            padding: 22px 58px;
+            background: transparent;
+            color: white;
+            border: 2px solid var(--gray);
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            text-decoration: none;
+            transition: all 0.5s ease;
+        }
+
+        .btn-primary:hover {
+            background: white;
+            color: black;
+            transform: translateY(-6px);
+        }
+
+        section { padding: 120px 0; }
+
+        .section-title {
+            font-size: 2.8rem;
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        #sobre { background: var(--surface); }
+
+        .about-text {
+            max-width: 720px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.25rem;
+            color: #ccc;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .skill-item {
+            background: var(--card);
+            padding: 34px 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            font-size: 1.2rem;
+            transition: all 0.4s;
+        }
+
+        .skill-item:hover {
+            transform: translateY(-10px);
+            border-color: var(--gray);
+        }
+
+        #diferenciais { background: var(--surface); }
+
+        .diferenciais {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .diferencial-item {
+            font-size: 1.2rem;
+            color: #ddd;
+        }
+
+        #contato {
+            background: var(--surface);
+            text-align: center;
+        }
+
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .btn-contact {
+            padding: 20px 48px;
+            background: transparent;
+            border: 1px solid var(--gray);
+            color: white;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-size: 1.1rem;
+            transition: all 0.4s;
+        }
+
+        .btn-contact:hover {
+            background: white;
+            color: black;
+        }
+
+        footer {
+            text-align: center;
+            padding: 80px 20px 40px;
+            color: #555;
+            font-size: 0.95rem;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1.2s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            
+            <!-- 🔥 LINHA 148 - SUBSTITUA AQUI SUA FOTO -->
+            <img src="imagens/flavia.jpg.jpeg" alt="Flavia Oliveira" class="profile-photo">
+            
+            <h1>FLAVIA<br>OLIVEIRA</h1>
+            <p class="title">DESENVOLVEDORA DE SISTEMAS</p>
+            <a href="#contato" class="btn-primary">ENTRE EM CONTATO</a>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+        <div class="container">
+            <h2 class="section-title fade-in">Sobre Mim</h2>
+            <p class="about-text fade-in">
+                Estudante de Desenvolvimento de Sistemas apaixonada por tecnologia. 
+                Programo em Python e venho desenvolvendo interfaces web modernas. 
+                Tenho fluência em inglês e busco constantemente novos desafios e oportunidades 
+                para crescer na área.
+            </p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title fade-in">Stack Tecnológica</h2>
+            <div class="skills-grid">
+                <div class="skill-item fade-in">Python</div>
+                <div class="skill-item fade-in">HTML5</div>
+                <div class="skill-item fade-in">CSS3</div>
+                <div class="skill-item fade-in">JavaScript</div>
+                <div class="skill-item fade-in">Git</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section id="diferenciais">
+        <div class="container">
+            <h2 class="section-title fade-in">Diferenciais</h2>
+            <div class="diferenciais">
+                <div class="diferencial-item fade-in">✓ Inglês Fluente</div>
+                <div class="diferencial-item fade-in">✓ Lógica de Programação</div>
+                <div class="diferencial-item fade-in">✓ Desenvolvimento Web</div>
+                <div class="diferencial-item fade-in">✓ Aprendizado Contínuo</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+        <div class="container">
+            <h2 class="section-title fade-in">Vamos Conversar</h2>
+            <p style="max-width: 600px; margin: 0 auto 3rem; font-size: 1.3rem; color: #bbb;">
+                Aberta a novas oportunidades, estágios e projetos na área de tecnologia.
+            </p>
+            <div class="contact-grid">
+                <a href="mailto:flaviaaraujodeoliver@gmail.com" class="btn-contact">E-mail</a>
+                <a href="https://wa.me/5519983058098" target="_blank" class="btn-contact">WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Flavia Oliveira • Portfólio desenvolvido com HTML5 e CSS3
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.2 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
